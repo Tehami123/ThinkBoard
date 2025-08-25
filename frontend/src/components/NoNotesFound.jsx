@@ -1,0 +1,26 @@
+import { NotebookIcon, Plus, PlusIcon } from 'lucide-react'
+import {Link} from "react-router"
+import React from 'react'
+
+const NoNotesFound = () => {
+  return (
+        <div className="flex flex-col text-white items-center justify-center py-16 space-y-6 max-w-md mx-auto text-center">
+      <div className="bg-primary/10 rounded-full p-8">
+        <NotebookIcon className="size-10 text-white" />
+      </div>
+      <h3 className="text-2xl font-bold">No notes yet</h3>
+      <p className="text-base-content/70">
+        Ready to organize your thoughts? Create your first note to get started on your journey.
+      </p>
+       <Link
+              to={"/create"}
+              
+              >
+                <span className='className=" bg-gradient-to-r from-green-500 text-white to-emerald-400 rounded-2xl hover:scale-105 hover:bg-green-500 px-4 py-2 focus:outline-none hover:shadow-lg"'>Create Your First Note</span>
+            </Link>
+    </div>
+
+  )
+}
+
+export default NoNotesFound
